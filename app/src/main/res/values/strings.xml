@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">AIKO AI</string>
+    <string name="tagline_always_with_you">Always With You</string>
+    <string name="tagline_subtitle">Your Personal Voice Assistant</string>
+    <string name="notification_channel_name">AIKO AI Always-Active Service</string>
+    <string name="notification_channel_description">Keeps AIKO AI listening for your wake word and voice commands while active.</string>
+    <string name="notification_title_listening">AIKO AI is Active</string>
+    <string name="notification_text_listening">Listening for Hey Aiko • Tap to open or use controls below</string>
+    <string name="notification_title_paused">AIKO AI is Paused</string>
+    <string name="notification_text_paused">Tap Resume to continue hands-free listening</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_stop_ai">Stop AI</string>
+    <string name="cd_aiko_avatar">AIKO AI Assistant Avatar</string>
+    <string name="cd_aiko_logo">AIKO AI Logo</string>
+    <string name="cd_mic_button">Tap to speak to AIKO AI</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_settings">Open Settings</string>
+    <string name="cd_drawer">Open Navigation Menu</string>
+    <string name="accessibility_service_description">AIKO AI Screen &amp; Social Assistant helps you read what is on your screen, track your local app activity, and scroll, like, comment, or reply in WhatsApp, TikTok, Messenger, and Facebook when you ask. Passwords and protected fields are never saved.</string>
+</resources>

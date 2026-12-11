@@ -1,0 +1,6 @@
+{
+  "name": "AIKO AI",
+  "description": "Offline-first multilingual Android voice assistant with natural female voice, local AI inference architecture, always-active foreground service, and voice-powered phone control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

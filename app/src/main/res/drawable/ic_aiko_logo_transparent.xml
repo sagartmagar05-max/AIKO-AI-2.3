@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Outer neon purple-blue ring (transparent background) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M60,8 A52,52 0 1,1 59.99,8 Z"
+        android:strokeWidth="3.5">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:endX="108"
+                android:endY="108"
+                android:startX="12"
+                android:startY="12"
+                android:type="linear">
+                <item android:color="#D946EF" android:offset="0.0" />
+                <item android:color="#7C3AED" android:offset="0.5" />
+                <item android:color="#00E5FF" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Middle electric blue ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M60,18 A42,42 0 1,1 59.99,18 Z"
+        android:strokeWidth="2"
+        android:strokeColor="#38BDF8" />
+    <!-- Core translucent orb -->
+    <path android:pathData="M60,26 A34,34 0 1,1 59.99,26 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="60"
+                android:centerY="60"
+                android:gradientRadius="34"
+                android:type="radial">
+                <item android:color="#CC00E5FF" android:offset="0.0" />
+                <item android:color="#AA7C3AED" android:offset="0.6" />
+                <item android:color="#44070612" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Waveform bars -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,56 L46,56 L46,64 L42,64 Z M50,48 L54,48 L54,72 L50,72 Z M58,40 L62,40 L62,80 L58,80 Z M66,48 L70,48 L70,72 L66,72 Z M74,56 L78,56 L78,64 L74,64 Z" />
+</vector>
